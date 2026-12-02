@@ -1,0 +1,17 @@
+{
+  "name": "AI Engineer Academy — Labs",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "bash labs/bootstrap.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"],
+      "settings": {
+        "python.defaultInterpreterPath": "labs/.venv/bin/python"
+      }
+    }
+  },
+  "remoteEnv": {
+    "PYTHONUNBUFFERED": "1",
+    "PATH": "${containerWorkspaceFolder}/labs/.venv/bin:${containerEnv:PATH}"
+  }
+}

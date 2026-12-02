@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Sync labs",
+      "type": "shell",
+      "command": "python labs/labs_sync.py",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "detail": "Pull your current + finished weeks from the Academy (run after you complete a week)."
+    }
+  ]
+}

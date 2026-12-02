@@ -1,0 +1,18 @@
+# Installs the `aiea` command into the labs virtualenv (`pip install -e .` from labs/).
+# Stdlib only: no runtime dependencies. Lab packages come from requirements.txt.
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aiea-labs"
+version = "1.0.0"
+description = "AI Engineer Academy lab command line: sync, status, submit, hint, doctor"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+aiea = "aiea:main"
+
+[tool.setuptools]
+py-modules = ["aiea", "labs_sync"]

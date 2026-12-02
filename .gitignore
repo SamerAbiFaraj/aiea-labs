@@ -1,0 +1,19 @@
+# Synced lab content — pulled per-student by `aiea sync`, never committed here.
+labs/week*/
+labs/enterprise*/
+
+# Python env + runtime artifacts
+.venv/
+labs/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.env
+labs/.env
+**/llm_calls.jsonl
+
+# aiea: holdout tests and run results are deleted after every run; never commit them
+.aiea_holdout/
+.aiea_run.xml
+labs/.aiea_sync.json
+*.egg-info/
