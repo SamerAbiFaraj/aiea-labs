@@ -26,7 +26,7 @@ python -m pip install --quiet -r requirements.txt
 if [ ! -f .env ]; then
   if [ -f .env.example ]; then
     cp .env.example .env
-    echo "==> Created .env from .env.example — add your ANTHROPIC_API_KEY"
+    echo "==> Created .env from .env.example — set LLM_PROVIDER and the API key for that provider"
   fi
 fi
 

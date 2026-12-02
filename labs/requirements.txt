@@ -1,4 +1,5 @@
 anthropic>=1.0
+openai>=1.0          # used for LLM_PROVIDER=openai, gemini and openai_compatible
 pydantic>=2.6
 python-dotenv>=1.0
 numpy>=1.26

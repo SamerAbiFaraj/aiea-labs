@@ -54,7 +54,7 @@ MAX_MESSAGE_CHARS = 500
 MAX_REQUEST_BYTES = int(1.1 * 1024 * 1024)
 
 TEST_TIMEOUT_S = 15 * 60
-REQUIRED_PACKAGES = ("pytest", "pydantic", "anthropic", "dotenv", "numpy")
+REQUIRED_PACKAGES = ("pytest", "pydantic", "anthropic", "openai", "dotenv", "numpy")
 
 EXIT_OK, EXIT_FAILING, EXIT_USAGE = 0, 1, 2
 EXIT_TOKEN, EXIT_RATE, EXIT_WEEK, EXIT_NETWORK, EXIT_SERVER = 3, 4, 5, 6, 7

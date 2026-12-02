@@ -21,7 +21,7 @@ Write-Host '==> Installing requirements'
 if (-not (Test-Path '.env')) {
   if (Test-Path '.env.example') {
     Copy-Item '.env.example' '.env'
-    Write-Host '==> Created .env from .env.example — add your ANTHROPIC_API_KEY'
+    Write-Host '==> Created .env from .env.example — set LLM_PROVIDER and the API key for that provider'
   }
 }
 

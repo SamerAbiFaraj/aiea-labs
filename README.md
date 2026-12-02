@@ -11,7 +11,10 @@ future weeks, holdout tests and reference solutions stay on the server until you
 2. In GitHub, add two **Codespaces secrets** (Settings → Codespaces → Secrets), both
    scoped to this repo:
    - `AIEA_LABS_TOKEN` — paste the token from step 1
-   - `ANTHROPIC_API_KEY` — your own Anthropic key (needed to *run* labs live; tests pass without it)
+   - the API key for the model provider you chose: `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` or
+     `GEMINI_API_KEY` (needed to *run* labs live; tests pass without it). Also add `LLM_PROVIDER`
+     (`anthropic`, `openai`, `gemini` or `openai_compatible`) and, for anything but Anthropic,
+     `LLM_MODEL`. See `labs/README.md` → "Choosing your model provider".
 3. Click **Code → Codespaces → Create codespace**. On first boot it installs
    dependencies and the `aiea` command, syncs your open weeks, and runs `aiea doctor`.
 
